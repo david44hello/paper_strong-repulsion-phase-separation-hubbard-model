@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "enable_nanoda": true,
+  "theorem_names": [
+    "FixedU.energy",
+    "FixedU.sharp_interval",
+    "FixedU.spatial_separation",
+    "FixedU.stable_affinity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
