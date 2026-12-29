@@ -1,22 +1,29 @@
-# Light Doping Splits the Hubbard Model at Every Fixed Strong Repulsion U into Two Phases, up to Energies Smaller than Every Power of 1/U
+# Visscher's (1974) Phase Separation Holds in the Lightly Doped Hubbard Model, up to Energies Smaller than Every Power of 1/U
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (2026-12-28)  
+**Version:** `v3` (2026-12-29)  
 **Permanent record:** https://mathpreprints.org/NJZLV.TZQDW  
-**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595529
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25770255  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25595529  
+**Hexagon Math:** https://hexagonmath.org/2612.10756
 
 ## Abstract
 
-We consider the Hubbard model with nearest-neighbor hopping on the square and on the simple cubic lattice, in the thermodynamic limit, at a fixed large repulsion U. The hopping amplitude is one. Emery, Kivelson and Lin argued in 1990 that a lightly doped antiferromagnet separates into a phase without holes and a phase that is rich in holes. We prove this for the Hubbard model up to an energy that is smaller than every power of 1/U. Let e_U(δ) be the energy per site at the hole density δ, minus the one at half filling and minus the lowest kinetic energy -2d of each hole, where d is 2 or 3. There is a constant ρ_*, given explicitly in terms of the ground state energy of the undoped antiferromagnet, such that for every ν > 0 and every fixed U ≥ U_ν we have |e_U(δ) - m_U δ| ≤ exp(-U^(1/12)) for all 0 ≤ δ ≤ (1-ν) ρ_* (4/U)^(d/(d+2)), with one number m_U. In the ground states at these densities the expected fraction of the cubes that are neither almost empty of holes nor have at least nearly the density ρ_* (4/U)^(d/(d+2)) is small, for suitable divisions into cubes, also with sides much larger than every power of U. For the proof we use the quasi-local unitary of Abanin, De Roeck, Ho and Huveneers, which removes the virtual pairs of an empty and a doubly occupied site up to a very small remainder. What is left is the t-J model with a small perturbation that conserves the number of the holes. We show that for every small perturbation of this kind the energy is exactly an affine function of the density on the interval. For the t-J model itself this was proved in two companion papers.
+Visscher argued in 1974 that the lightly doped Hubbard model at large repulsion U separates into an undoped phase and one rich in holes. At fixed U this was known only if one kind of electrons moves much more slowly than the other, or not at all. We prove it for every fixed large U with equal hopping amplitudes, on the square and simple cubic lattices, up to a very small error: on an interval of hole densities that starts at zero and has the optimal length to leading order, the ground state energy per site is affine up to an error of at most exp(-U^(1/12)). At these densities nearly all cubes of a ground state, on suitable scales up to exp(U^(1/12)), are almost undoped or have at least nearly the density of the second phase. The main step is a stability theorem for the t-J model at small fixed exchange, where Emery, Kivelson and Lin proposed phase separation in 1990 and we proved it in two companion papers: at light doping its energy remains exactly affine under all translation-invariant perturbations of finite range that conserve the number of holes, are small compared with the exchange away from the holes, and at most of its order next to them. A quasi-local unitary of Abanin, De Roeck, Ho and Huveneers brings the Hubbard model into this class, up to a very small remainder.
 
 ## Lean 4 Verification
 
-Lean source link (when available): https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model/tree/main/lean
+Theorem numbers in version 3 match version 2 (Theorems 1.1, 1.3, 1.4 and Corollary 1.2 are unchanged).
+
+Theorem numbers as in version 3 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_strong-repulsion-phase-separation-hubbard-model/
 
 ## Contents
 
-- `paper/strong_repulsion_hubbard_model_v2.pdf`: the paper (v2, 14 pages).
-- `paper/strong_repulsion_hubbard_model_v2.tex`: its LaTeX source.
+- `paper/strong_repulsion_hubbard_model_v3.pdf`: the paper (v3, 23 pages).
+- `paper/strong_repulsion_hubbard_model_v3.tex`: its LaTeX source.
+- `paper/fig1_energy_and_cubes.pdf, paper/fig2_perturbation_map.pdf, paper/fig3_counting.pdf, paper/fig4_contour.pdf`: the figures.
 - `lean/`: the Lean 4 formalization.
 - `third_party/`: required license texts for earlier or third-party material.
 - `SHA256SUMS`: checksums of the files.

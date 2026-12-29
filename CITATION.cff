@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you cite this preprint, please use the metadata below."
-title: "Light Doping Splits the Hubbard Model at Every Fixed Strong Repulsion U into Two Phases, up to Energies Smaller than Every Power of 1/U"
+title: "Visscher's (1974) Phase Separation Holds in the Lightly Doped Hubbard Model, up to Energies Smaller than Every Power of 1/U"
 type: article
 authors:
   - family-names: "Goel"
     given-names: "Dave"
     orcid: "https://orcid.org/0009-0008-7568-1943"
-version: "v2"
-date-released: 2026-12-28
+version: "v3"
+date-released: 2026-12-29
 doi: "10.5281/zenodo.25595529"
 repository-code: "https://github.com/david44hello/paper_strong-repulsion-phase-separation-hubbard-model"
